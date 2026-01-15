@@ -1,5 +1,11 @@
 *This project has been created as part of the 42 curriculum by dporhomo.*
 
+![Score](https://img.shields.io/badge/Score-125%2F100-success?style=for-the-badge&logo=42)
+![Language](https://img.shields.io/badge/Language-C-blue?style=for-the-badge)
+![Completion Date](https://img.shields.io/badge/Completed-Dec%2029%2C%202025-orange?style=for-the-badge)
+
+**Project Status:** ✅ Completed with Bonus
+
 # Get Next Line
 
 ## Description
